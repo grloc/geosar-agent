@@ -1,0 +1,16 @@
+{
+  "projet": "ECHO Fonderie - connecteur ESP32-CAM",
+  "date_alger": "2026-12-29 00:11:30",
+  "simulations_depuis_dernier_envoi": 1,
+  "simulations_total_sd": 1,
+  "dernier_mode": "anode",
+  "dernier_statut": "MIL-A-24779 Type Al-2 OK",
+  "dernier_conseil": "Composition dans la norme",
+  "ti_ppm": 0,
+  "v_ppm": 0,
+  "ti_tinyml_ppm": -1,
+  "v_tinyml_ppm": -1,
+  "modele_gmi": "deepseek-ai/deepseek-v4.1-flash-1214",
+  "reponse_gmi": "HTTP 200 ",
+  "appels_gmi": 1
+}
