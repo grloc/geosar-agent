@@ -1,0 +1,6 @@
+.env
+.env.txt
+dataset_or/
+__pycache__/
+*.pyc
+.git/
