@@ -1,0 +1,16 @@
+{
+  "projet": "ECHO Fonderie - connecteur ESP32-CAM",
+  "date_alger": "2026-12-29 06:20:57",
+  "simulations_depuis_dernier_envoi": 2,
+  "simulations_total_sd": 2,
+  "dernier_mode": "alu",
+  "dernier_statut": "TRAITEMENT INSUFFISANT",
+  "dernier_conseil": "Ajouter Bore, ratio cible environ 1.5",
+  "ti_ppm": 10.0174,
+  "v_ppm": 56.50831,
+  "ti_tinyml_ppm": 21.6,
+  "v_tinyml_ppm": 47.7,
+  "modele_gmi": "aucun",
+  "reponse_gmi": "",
+  "appels_gmi": 0
+}
