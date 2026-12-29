@@ -1,0 +1,16 @@
+{
+  "projet": "ECHO Fonderie - connecteur ESP32-CAM",
+  "date_alger": "2026-12-30 00:00:34",
+  "simulations_depuis_dernier_envoi": 5,
+  "simulations_total_sd": 5,
+  "dernier_mode": "alzn",
+  "dernier_statut": "Ti/V ELEVE",
+  "dernier_conseil": "Augmenter B ou temps",
+  "ti_ppm": 18.944,
+  "v_ppm": 30.39,
+  "ti_tinyml_ppm": 15.03333,
+  "v_tinyml_ppm": 29.32727,
+  "modele_gmi": "Qwen/Qwen3.8-27B",
+  "reponse_gmi": "{\n\"b_reco\": 0.02,\n\"alf3_reco\": 2.5,\n\"temps_reco\": 28,\n\"decision\": \"Paramètres conformes : Ti 15ppm (cible <=12) nécessite surveillance, V 15ppm OK, Bore 0.02% minimal.\"\n}",
+  "appels_gmi": 1
+}
