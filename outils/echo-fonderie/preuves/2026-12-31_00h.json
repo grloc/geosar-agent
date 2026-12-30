@@ -1,0 +1,16 @@
+{
+  "projet": "ECHO Fonderie - connecteur ESP32-CAM",
+  "date_alger": "2026-12-31 00:00:21",
+  "simulations_depuis_dernier_envoi": 1,
+  "simulations_total_sd": 10,
+  "dernier_mode": "alzn",
+  "dernier_statut": "Ti/V ELEVE",
+  "dernier_conseil": "Augmenter B ou temps",
+  "ti_ppm": 15.5508,
+  "v_ppm": 15.24888,
+  "ti_tinyml_ppm": 34.79286,
+  "v_tinyml_ppm": 32.64286,
+  "modele_gmi": "google/gemini-3.8-flash",
+  "reponse_gmi": "HTTP 200 {\"id\":\"oWA1a72uIbSVq8YPsLaomAI\",\"object\":\"chat.completion\",\"created\":1798660277,\"model\":\"google/gemini-3.8-flash\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"```json\\n{\\\"b",
+  "appels_gmi": 2
+}
