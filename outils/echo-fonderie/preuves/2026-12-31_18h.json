@@ -1,0 +1,16 @@
+{
+  "projet": "ECHO Fonderie - connecteur ESP32-CAM",
+  "date_alger": "2026-12-31 18:05:30",
+  "simulations_depuis_dernier_envoi": 11,
+  "simulations_total_sd": 20,
+  "dernier_mode": "alzn",
+  "dernier_statut": "Ti/V ELEVE",
+  "dernier_conseil": "Augmenter B ou temps",
+  "ti_ppm": 18.944,
+  "v_ppm": 30.39,
+  "ti_tinyml_ppm": 15.03333,
+  "v_tinyml_ppm": 29.32727,
+  "modele_gmi": "google/gemini-3.8-flash",
+  "reponse_gmi": "{\"b_reco\":0.006,\"alf3_reco\":1.0,\"temps_reco\":30,\"decision\":\"Reduire ajout de B a 0.006% pour eviter B residuel, augmenter AlF3 a 1.0% et prolonger a 30 min\"}",
+  "appels_gmi": 3
+}
